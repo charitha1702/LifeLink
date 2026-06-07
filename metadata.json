@@ -1,0 +1,8 @@
+{
+  "name": "LifeLink – Smart Blood Donation Ecosystem",
+  "description": "A modern healthcare web application designed to connect donors, hospitals, and organizers for a more efficient blood donation process.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
