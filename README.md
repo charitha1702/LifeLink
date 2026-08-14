@@ -4,6 +4,9 @@ LifeLink is a smart blood donation and healthcare coordination platform designed
 
 The platform simplifies the blood donation process by enabling donor registration, eligibility tracking, appointment management, sample testing, donation progress tracking, emergency blood requests, and role-based dashboards.
 
+## LIVE PROTOTYPE(GOOGLE AI STUDIO)
+**https://aistudio.google.com/apps/73e014ec-efbb-4eca-9824-1ccf5eb4f4a4?showAssistant=true&project=gen-lang-client-0595929875&showPreview=true&fullscreenApplet=true**
+
 ## Key Features
 
 ### Donor Management
